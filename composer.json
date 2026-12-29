@@ -1,0 +1,39 @@
+{
+    "name": "nevue/laravel",
+    "description": "Nevue web analytics for Laravel: see which post, ad, search or AI assistant brings visitors, sign-ups and sales. No cookies.",
+    "keywords": ["laravel", "analytics", "web-analytics", "nevue", "privacy", "cookieless", "revenue", "blade"],
+    "homepage": "https://nevue.io",
+    "license": "MIT",
+    "authors": [
+        { "name": "Nevue", "homepage": "https://nevue.io" }
+    ],
+    "support": {
+        "docs": "https://nevue.io/docs",
+        "issues": "https://github.com/nevueweb/laravel-nevue/issues",
+        "source": "https://github.com/nevueweb/laravel-nevue"
+    },
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": { "Nevue\\Laravel\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Nevue\\Laravel\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Nevue\\Laravel\\NevueServiceProvider"],
+            "aliases": { "Nevue": "Nevue\\Laravel\\Facades\\Nevue" }
+        }
+    },
+    "config": { "sort-packages": true },
+    "minimum-stability": "stable"
+}
